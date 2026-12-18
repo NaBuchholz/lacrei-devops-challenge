@@ -1,5 +1,7 @@
 # Lacrei DevOps Challenge
 
+[![CI](https://github.com/NaBuchholz/lacrei-devops-challenge/actions/workflows/ci.yml/badge.svg)](https://github.com/NaBuchholz/lacrei-devops-challenge/actions/workflows/ci.yml)
+
 API Django mínima com `GET /health`, Python 3.13, Django 5, Ruff, testes
 automatizados e imagem Docker executada como usuário não-root.
 
